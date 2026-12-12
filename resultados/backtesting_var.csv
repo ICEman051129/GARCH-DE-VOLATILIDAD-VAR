@@ -1,0 +1,7 @@
+nivel,metodo,violaciones,esperadas,tasa_%,p_Kupiec,p_Christoffersen
+99%,GARCH-t,13,10.0,1.3,0.3621,0.5582
+99%,Simulación histórica,16,10.0,1.6,0.0794,0.4705
+99%,Normal (σ constante),20,10.0,2.0,0.0051,0.4135
+95%,GARCH-t,58,50.0,5.8,0.2571,0.8289
+95%,Simulación histórica,52,50.0,5.2,0.773,0.183
+95%,Normal (σ constante),50,50.0,5.0,1.0,0.1379
