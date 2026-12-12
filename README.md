@@ -2,7 +2,6 @@
 
 Proyecto de series de tiempo financieras en **Python**: se modela el rendimiento diario de un activo con un **ARMA-GARCH(1,1) con innovaciones t de Student**, se pronostica su volatilidad y se calcula el **VaR a 1 día**, evaluándolo con las pruebas de **Kupiec** y **Christoffersen** frente a dos métodos alternativos.
 
-Todos los métodos (ADF, ACF/PACF, Ljung-Box, ARCH-LM, ARMA, GARCH por máxima verosimilitud, VaR y backtesting) están **programados desde cero con numpy y scipy**, sin `statsmodels` ni `arch`, para que cada fórmula sea auditable.
 
 **Autor:** Mikel Augusto Marín Rodríguez · Facultad de Actuaría y Ciencia de Datos, UMSNH
 
@@ -48,7 +47,7 @@ GARCH-DE-VOLATILIDAD-VAR/
 
 La serie se simula con un proceso AR(1)-GARCH(1,1) con innovaciones t de Student, parámetros fijos (`data/parametros_verdaderos.json`) y semilla fija, así que cualquiera obtiene exactamente los mismos datos.
 
-Se usaron datos sintéticos por dos razones. Primero, el trabajo es un ejercicio de práctica y el docente indicó que podían usarse datos sintéticos. Segundo, conocer el proceso que generó la serie permite comprobar si el modelo recupera los parámetros y la volatilidad verdadera, algo que con datos reales no se puede verificar.
+Se usaron datos sintéticos por dos razones. Primero, el trabajo es un ejercicio de práctica y el profesor indicó que podían usarse datos sintéticos en el proyecto final de modelado de volatilidad var para la materia de matematicas financieras. Segundo, conocer el proceso que generó la serie permite comprobar si el modelo recupera los parámetros y la volatilidad verdadera, algo que con datos reales no se puede verificar.
 
 ## 4. Requisitos
 
